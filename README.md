@@ -7,7 +7,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://noman-shahid-f0kxhqw.gamma.site/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/nomanshahid00)
 
-![Live apps](https://img.shields.io/badge/Google_Play-18_live_apps-34A853?style=flat-square&logo=googleplay&logoColor=white) ![Android projects](https://img.shields.io/badge/Android_projects-50%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Live apps](https://img.shields.io/badge/Google_Play-18_live_apps-34A853?style=flat-square&logo=googleplay&logoColor=white) ![Downloads](https://img.shields.io/badge/Downloads-6.5M%2B_combined-F29900?style=flat-square) ![Android projects](https://img.shields.io/badge/Android_projects-50%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
 
 </div>
 
@@ -19,13 +19,18 @@ I build Android apps with **Kotlin**, using **Jetpack Compose** and **XML**. My 
 
 ## ⭐ Featured Apps
 
-| App | What it does |
-|---|---|
-| **[Network Doctor AI](https://play.google.com/store/apps/details?id=com.wifianalyzer.ai.speedtools)** | WiFi analyzer, speed test, device scanner and AI-powered troubleshooting |
-| **[AI Images & Sticker Maker](https://play.google.com/store/apps/details?id=com.ai.photo.avatar.sticker)** | Creates custom stickers from text prompts and photos with AI |
-| **[AI Voice Changer](https://play.google.com/store/apps/details?id=com.voicemagic.ai.changer)** | Voice effects, AI voice cloning and text to speech |
-| **[DocFlow](https://play.google.com/store/apps/details?id=com.docflow.filereader.pdfviewer.ai)** | Reads, scans and converts PDF and Office documents |
-| **[HD Video Downloader: 4k Player](https://play.google.com/store/apps/details?id=com.videohub.video.downloader.player)** | Video downloading and playback |
+| App | Downloads | What it does |
+|---|---|---|
+| **[Video Downloader & Player](https://play.google.com/store/apps/details?id=com.Reelmax.vidplay.save)** | 5M+ | Video downloading and playback |
+| **[ReelMax: HD Shorts Player](https://play.google.com/store/apps/details?id=com.playmax.vidplay.save)** | 1M+ | HD short video player |
+| **[HD Video Downloader: 4k Player](https://play.google.com/store/apps/details?id=com.videohub.video.downloader.player)** | 100K+ | Video downloading and playback |
+| **[4k Video Player](https://play.google.com/store/apps/details?id=com.fourk.videoplayer.music.audioplayer)** | 100K+ | 4K video player and downloader |
+| **[GPS Map Camera & GPS Tracker](https://play.google.com/store/apps/details?id=com.ai.mapnav.live.tracker)** | 100K+ | GPS map camera and location tracking |
+| **[Find Deleted Photos & Videos](https://play.google.com/store/apps/details?id=com.fm.photo.video.filerecovery.restoreall)** | 100K+ | Finds and recovers deleted media |
+| **[Caller Announcer](https://play.google.com/store/apps/details?id=com.smart.ai.call.name.announcer)** | 100K+ | Announces incoming callers, with call themes |
+| **[Network Doctor AI](https://play.google.com/store/apps/details?id=com.wifianalyzer.ai.speedtools)** | 10K+ | WiFi analyzer, speed test, device scanner and AI-powered troubleshooting |
+| **[AI Voice Changer](https://play.google.com/store/apps/details?id=com.voicemagic.ai.changer)** | 10K+ | Voice effects, AI voice cloning and text to speech |
+| **[AI Images & Sticker Maker](https://play.google.com/store/apps/details?id=com.ai.photo.avatar.sticker)** | 10K+ | Creates custom stickers from text prompts and photos with AI |
 
 ## 🤖 AI in My Work
 
@@ -50,34 +55,34 @@ I build Android apps with **Kotlin**, using **Jetpack Compose** and **XML**. My 
 ## 🚀 All Apps on Google Play
 
 ### Video and Media
-| App | Tech |
-|---|---|
-| [HD Video Downloader: 4k Player](https://play.google.com/store/apps/details?id=com.videohub.video.downloader.player) | Kotlin, Compose, Hilt, Koin, Room, Retrofit, Media3 |
-| [HD Video & Music Downloader](https://play.google.com/store/apps/details?id=com.videodownloaderfourk.player.hd) | Kotlin, Compose, Hilt, Room, Retrofit, Media3 |
-| [Video Downloader & Player](https://play.google.com/store/apps/details?id=com.Reelmax.vidplay.save) | Kotlin, XML, Retrofit, Media3 |
-| [Hd video player & downloader](https://play.google.com/store/apps/details?id=com.video.music.player.mediaplayer.HD) | Kotlin, Compose, Hilt, Room, Retrofit, Media3 |
-| [4k Video player: Hd Downloader](https://play.google.com/store/apps/details?id=com.fourk.videoplayer.music.audioplayer) | Kotlin, Compose, Hilt, Room, Retrofit, Media3 |
-| [ReelMax: HD Shorts Player](https://play.google.com/store/apps/details?id=com.playmax.vidplay.save) | Kotlin, XML, MVVM, Room, Retrofit, Media3 |
-| [AI Voice Changer: Sound Effect](https://play.google.com/store/apps/details?id=com.voicemagic.ai.changer) | Kotlin, XML, Retrofit, Media3 |
+| App | Downloads | Tech |
+|---|---|---|
+| [Video Downloader & Player](https://play.google.com/store/apps/details?id=com.Reelmax.vidplay.save) | 5M+ | Kotlin, XML, Retrofit, Media3 |
+| [ReelMax: HD Shorts Player](https://play.google.com/store/apps/details?id=com.playmax.vidplay.save) | 1M+ | Kotlin, XML, MVVM, Room, Retrofit, Media3 |
+| [HD Video Downloader: 4k Player](https://play.google.com/store/apps/details?id=com.videohub.video.downloader.player) | 100K+ | Kotlin, Compose, Hilt, Koin, Room, Retrofit, Media3 |
+| [4k Video player: Hd Downloader](https://play.google.com/store/apps/details?id=com.fourk.videoplayer.music.audioplayer) | 100K+ | Kotlin, Compose, Hilt, Room, Retrofit, Media3 |
+| [Hd video player & downloader](https://play.google.com/store/apps/details?id=com.video.music.player.mediaplayer.HD) | 10K+ | Kotlin, Compose, Hilt, Room, Retrofit, Media3 |
+| [AI Voice Changer: Sound Effect](https://play.google.com/store/apps/details?id=com.voicemagic.ai.changer) | 10K+ | Kotlin, XML, Retrofit, Media3 |
+| [HD Video & Music Downloader](https://play.google.com/store/apps/details?id=com.videodownloaderfourk.player.hd) | 5K+ | Kotlin, Compose, Hilt, Room, Retrofit, Media3 |
 
 ### Tools and Productivity
-| App | Tech |
-|---|---|
-| [Network Doctor AI: WiFi](https://play.google.com/store/apps/details?id=com.wifianalyzer.ai.speedtools) | Kotlin, Compose, XML, MVVM, Room, WorkManager |
-| [WiFi Ai Network Tool & Manager](https://play.google.com/store/apps/details?id=com.internetdoctr.wifispped.network.analyzer) | Kotlin, Compose, Maps, WorkManager |
-| [Phone Cleaner – AI Cleanup](https://play.google.com/store/apps/details?id=com.phonecleaner.ai.junkcleaner.antivirus) | Kotlin, Compose, Firebase, WorkManager |
-| [DocFlow: PDF Reader & Tools](https://play.google.com/store/apps/details?id=com.docflow.filereader.pdfviewer.ai) | Kotlin, XML, MVVM, Coroutines |
-| [ShareEZ: Transfer, Share Files](https://play.google.com/store/apps/details?id=com.sendease.ai.smartutility) | Kotlin, XML, Hilt, Room, Retrofit, MVVM |
-| [Invoice Maker & PDF Billing](https://play.google.com/store/apps/details?id=com.voicemaker.receiptgenerator) | Kotlin, XML, Firebase |
-| [GPS Map Camera & GPS Tracker](https://play.google.com/store/apps/details?id=com.ai.mapnav.live.tracker) | Kotlin, XML, Retrofit, Maps |
-| [Find Deleted Photos & Videos](https://play.google.com/store/apps/details?id=com.fm.photo.video.filerecovery.restoreall) | Kotlin, XML, Room, Firebase, Media3 |
+| App | Downloads | Tech |
+|---|---|---|
+| [GPS Map Camera & GPS Tracker](https://play.google.com/store/apps/details?id=com.ai.mapnav.live.tracker) | 100K+ | Kotlin, XML, Retrofit, Maps |
+| [Find Deleted Photos & Videos](https://play.google.com/store/apps/details?id=com.fm.photo.video.filerecovery.restoreall) | 100K+ | Kotlin, XML, Room, Firebase, Media3 |
+| [Network Doctor AI: WiFi](https://play.google.com/store/apps/details?id=com.wifianalyzer.ai.speedtools) | 10K+ | Kotlin, Compose, XML, MVVM, Room, WorkManager |
+| [Phone Cleaner – AI Cleanup](https://play.google.com/store/apps/details?id=com.phonecleaner.ai.junkcleaner.antivirus) | 10K+ | Kotlin, Compose, Firebase, WorkManager |
+| [ShareEZ: Transfer, Share Files](https://play.google.com/store/apps/details?id=com.sendease.ai.smartutility) | 10K+ | Kotlin, XML, Hilt, Room, Retrofit, MVVM |
+| [WiFi Ai Network Tool & Manager](https://play.google.com/store/apps/details?id=com.internetdoctr.wifispped.network.analyzer) | 1K+ | Kotlin, Compose, Maps, WorkManager |
+| [DocFlow: PDF Reader & Tools](https://play.google.com/store/apps/details?id=com.docflow.filereader.pdfviewer.ai) | 1K+ | Kotlin, XML, MVVM, Coroutines |
+| [Invoice Maker & PDF Billing](https://play.google.com/store/apps/details?id=com.voicemaker.receiptgenerator) | 1K+ | Kotlin, XML, Firebase |
 
 ### AI, Calls and Fun
-| App | Tech |
-|---|---|
-| [AI Images & Sticker Maker](https://play.google.com/store/apps/details?id=com.ai.photo.avatar.sticker) | Kotlin, Compose, XML, Hilt, Retrofit, Firebase |
-| [Caller Announcer - Call Themes](https://play.google.com/store/apps/details?id=com.smart.ai.call.name.announcer) | Kotlin, XML, Firebase |
-| [Funny Prank Call & funny sound](https://play.google.com/store/apps/details?id=com.prankcall.rigtone.audiocall) | Kotlin, XML, Firebase, Media3 |
+| App | Downloads | Tech |
+|---|---|---|
+| [Caller Announcer - Call Themes](https://play.google.com/store/apps/details?id=com.smart.ai.call.name.announcer) | 100K+ | Kotlin, XML, Firebase |
+| [AI Images & Sticker Maker](https://play.google.com/store/apps/details?id=com.ai.photo.avatar.sticker) | 10K+ | Kotlin, Compose, XML, Hilt, Retrofit, Firebase |
+| [Funny Prank Call & funny sound](https://play.google.com/store/apps/details?id=com.prankcall.rigtone.audiocall) | 10K+ | Kotlin, XML, Firebase, Media3 |
 
 ## 📱 More Projects
 

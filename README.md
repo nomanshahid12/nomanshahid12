@@ -44,6 +44,7 @@
 | [ShareEZ: Transfer, Share Files](https://play.google.com/store/apps/details?id=com.sendease.ai.smartutility) | Kotlin, XML, Hilt, Room, Retrofit, MVVM |
 | [Invoice Maker & PDF Billing](https://play.google.com/store/apps/details?id=com.voicemaker.receiptgenerator) | Kotlin, XML, Firebase |
 | [GPS Map Camera & GPS Tracker](https://play.google.com/store/apps/details?id=com.ai.mapnav.live.tracker) | Kotlin, XML, Retrofit, Maps |
+| [Find Deleted Photos & Videos](https://play.google.com/store/apps/details?id=com.fm.photo.video.filerecovery.restoreall) | Kotlin, XML, Room, Firebase, Media3 |
 
 ### AI, Calls and Fun
 | App | Tech |
@@ -54,44 +55,62 @@
 
 ## 📱 More Projects
 
-> Most of my app source code is private. Here is an overview.
+> Source code of these apps is private. Here is an overview.
 
-### Video and Media
+### Video, Photo and AI
 | Project | Tech |
 |---|---|
 | FMaX Play | Kotlin, XML, MVVM, Room, Retrofit, Media3 |
+| Video Downloader 2.0 | Kotlin, Compose, XML, Hilt, Koin, Room, Retrofit, Media3 |
+| Photo Editor (3 versions) | Kotlin, XML, Koin, MVVM, Retrofit, Firebase |
+| AI Photo Magic (background remover) | Kotlin, XML, Koin, MVVM, Retrofit |
+| Advanced Photo Recovery | Kotlin, XML, MVVM, Retrofit, Coroutines, Media3 |
+| Face Swap AI | Kotlin, XML, Hilt, Room, Retrofit, Firebase |
+| AI Sticker Genie | Kotlin, Compose, Hilt, Retrofit, Firebase |
+| AI Avatar Sticker Generator | Kotlin, Compose, XML, Hilt, Retrofit, Firebase |
+| Sticker Box | Kotlin, Compose, Hilt, Room, CameraX, Media3 |
 
-### AI and Creative
+### Utilities and Productivity
 | Project | Tech |
 |---|---|
-| Sticker Box (WhatsApp stickers) | Kotlin, Compose, Hilt, Room, CameraX |
-| Photo Editor | Kotlin, XML, Koin, MVVM, Retrofit |
-| Face Swap | Kotlin, XML, Hilt, Room, Retrofit |
-| AI Magic | Kotlin, XML, Koin, MVVM, Retrofit |
+| Translator (2 versions) | Kotlin, C++, XML, Hilt, ML Kit, CameraX, WorkManager |
+| Voice Typing Keyboard | Kotlin, XML, MVVM, Room, ML Kit, CameraX |
+| WhatsScan / QR Scanner (2 versions) | Kotlin, XML, Hilt, Room, ML Kit, CameraX, WorkManager |
+| WhatsScan Features | Kotlin, XML, CameraX, Maps |
+| Zee Scanner | Kotlin, XML, MVVM, Room, ML Kit, CameraX |
+| All Document Reader | Kotlin, XML, MVVM, Coroutines |
+| File Transfer and Share | Kotlin, XML, Hilt, Room, MVVM, Media3 |
+| AI Calculator (3 versions) | Kotlin, XML, Hilt, Room, MVVM, CameraX |
+| Compass and Weather Forecast | Kotlin, Compose, XML, MVVM, CameraX, Maps |
+| Calculator, Compass and Weather | Kotlin, XML, Room, Retrofit, ML Kit, Maps |
+| Phone Cleaner | Kotlin, Compose, MVVM, WorkManager |
+| Auto Multi Clicker | Kotlin, XML |
 
-### Utilities and Tools
+### Security, Location and Camera
 | Project | Tech |
 |---|---|
-| Translator | Kotlin, C++, XML, Hilt, ML Kit, CameraX |
-| Custom Keyboard | Kotlin, XML, MVVM, Room, ML Kit |
-| File Transfer | Kotlin, XML, Hilt, Room, MVVM |
-| Calculators (scientific and AI) | Kotlin, XML, Room, MVVM, CameraX |
-| Compass | Kotlin, Compose, Maps, CameraX |
-
-### Camera, Location and Security
-| Project | Tech |
-|---|---|
+| Antivirus and Junk Cleaner | Kotlin, Compose |
+| Anti-Theft | Kotlin, XML |
+| Vault | Kotlin, XML |
 | GPS Camera | Kotlin, XML, CameraX, Maps |
-| Photo Recovery | Kotlin, XML, MVVM, Media3 |
-| Anti-Theft, Antivirus and Vault | Kotlin, XML, Compose |
+| Tracking App | Kotlin, XML, Coroutines, Maps |
 
 ### Calls and Fun
 | Project | Tech |
 |---|---|
-| Prank Sounds and Video Call | Kotlin, Compose, Hilt, Room, Media3 |
-| Name Ringtone Maker | Kotlin, XML, Firebase |
-| Auto Multi Clicker | Kotlin, XML |
+| Prank Call Sounds (2 versions) | Kotlin, XML, Hilt, Room, CameraX, Media3 |
+| Funny Prank Sounds | Kotlin, Compose, Hilt, Room, CameraX, Media3 |
+| Name Ringtone Maker | Kotlin, XML |
+
+### Modules and Practice
+| Project | Tech |
+|---|---|
+| Ads Module | Kotlin, XML, AdMob |
+| Compose Practice | Kotlin, Compose |
+| Learning Project | Kotlin, Compose |
 
 ## 🌐 Web
 - [Globoraa](https://globoraa.com): calculators, file and image tools, and visa guides for expats and travellers
 - [Personal Portfolio](https://github.com/nomanshahid12/Personal-Portfolio): JavaScript
+- [TSL PK Website](https://github.com/nomanshahid12/tsl-pk-website): HTML
+- [LockVerse Privacy Page](https://github.com/nomanshahid12/lockverse-privacy): HTML

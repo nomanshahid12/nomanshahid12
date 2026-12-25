@@ -21,22 +21,49 @@
 - **Device and media:** CameraX, Media3 / ExoPlayer, ML Kit, Maps and Location, WorkManager
 - **Monetization:** AdMob, Play Billing
 
-## 📱 Projects
+## 🚀 Live on Google Play
+
+### Video and Media
+| App | Tech |
+|---|---|
+| [HD Video Downloader: 4k Player](https://play.google.com/store/apps/details?id=com.videohub.video.downloader.player) | Kotlin, Compose, Hilt, Koin, Room, Retrofit, Media3 |
+| [HD Video & Music Downloader](https://play.google.com/store/apps/details?id=com.videodownloaderfourk.player.hd) | Kotlin, Compose, Hilt, Room, Retrofit, Media3 |
+| [Video Downloader & Player](https://play.google.com/store/apps/details?id=com.Reelmax.vidplay.save) | Kotlin, XML, Retrofit, Media3 |
+| [Hd video player & downloader](https://play.google.com/store/apps/details?id=com.video.music.player.mediaplayer.HD) | Kotlin, Compose, Hilt, Room, Retrofit, Media3 |
+| [4k Video player: Hd Downloader](https://play.google.com/store/apps/details?id=com.fourk.videoplayer.music.audioplayer) | Kotlin, Compose, Hilt, Room, Retrofit, Media3 |
+| [ReelMax: HD Shorts Player](https://play.google.com/store/apps/details?id=com.playmax.vidplay.save) | Kotlin, XML, MVVM, Room, Retrofit, Media3 |
+| [AI Voice Changer: Sound Effect](https://play.google.com/store/apps/details?id=com.voicemagic.ai.changer) | Kotlin, XML, Retrofit, Media3 |
+
+### Tools and Productivity
+| App | Tech |
+|---|---|
+| [Network Doctor AI: WiFi](https://play.google.com/store/apps/details?id=com.wifianalyzer.ai.speedtools) | Kotlin, Compose, XML, MVVM, Room, WorkManager |
+| [WiFi Ai Network Tool & Manager](https://play.google.com/store/apps/details?id=com.internetdoctr.wifispped.network.analyzer) | Kotlin, Compose, Maps, WorkManager |
+| [Phone Cleaner – AI Cleanup](https://play.google.com/store/apps/details?id=com.phonecleaner.ai.junkcleaner.antivirus) | Kotlin, Compose, Firebase, WorkManager |
+| [DocFlow: PDF Reader & Tools](https://play.google.com/store/apps/details?id=com.docflow.filereader.pdfviewer.ai) | Kotlin, XML, MVVM, Coroutines |
+| [ShareEZ: Transfer, Share Files](https://play.google.com/store/apps/details?id=com.sendease.ai.smartutility) | Kotlin, XML, Hilt, Room, Retrofit, MVVM |
+| [Invoice Maker & PDF Billing](https://play.google.com/store/apps/details?id=com.voicemaker.receiptgenerator) | Kotlin, XML, Firebase |
+| [GPS Map Camera & GPS Tracker](https://play.google.com/store/apps/details?id=com.ai.mapnav.live.tracker) | Kotlin, XML, Retrofit, Maps |
+
+### AI, Calls and Fun
+| App | Tech |
+|---|---|
+| [AI Images & Sticker Maker](https://play.google.com/store/apps/details?id=com.ai.photo.avatar.sticker) | Kotlin, Compose, XML, Hilt, Retrofit, Firebase |
+| [Caller Announcer - Call Themes](https://play.google.com/store/apps/details?id=com.smart.ai.call.name.announcer) | Kotlin, XML, Firebase |
+| [Funny Prank Call & funny sound](https://play.google.com/store/apps/details?id=com.prankcall.rigtone.audiocall) | Kotlin, XML, Firebase, Media3 |
+
+## 📱 More Projects
 
 > Most of my app source code is private. Here is an overview.
 
 ### Video and Media
 | Project | Tech |
 |---|---|
-| Video Downloader | Kotlin, Compose, Hilt, Room, Retrofit, Media3 |
-| HD Video Player | Kotlin, Compose, Hilt, Room, Media3 |
 | FMaX Play | Kotlin, XML, MVVM, Room, Retrofit, Media3 |
-| Voice Changer | Kotlin, XML, Retrofit, Media3 |
 
 ### AI and Creative
 | Project | Tech |
 |---|---|
-| AI Sticker Generator | Kotlin, Compose, Hilt, Retrofit, Firebase |
 | Sticker Box (WhatsApp stickers) | Kotlin, Compose, Hilt, Room, CameraX |
 | Photo Editor | Kotlin, XML, Koin, MVVM, Retrofit |
 | Face Swap | Kotlin, XML, Hilt, Room, Retrofit |
@@ -45,30 +72,24 @@
 ### Utilities and Tools
 | Project | Tech |
 |---|---|
-| Network Doctor | Kotlin, Compose, WorkManager |
-| Wi-Fi Analyzer | Kotlin, Compose, MVVM, Room, WorkManager |
-| Phone Cleaner | Kotlin, Compose, WorkManager |
 | Translator | Kotlin, C++, XML, Hilt, ML Kit, CameraX |
-| All Document Reader | Kotlin, XML, MVVM, Coroutines |
 | Custom Keyboard | Kotlin, XML, MVVM, Room, ML Kit |
 | File Transfer | Kotlin, XML, Hilt, Room, MVVM |
 | Calculators (scientific and AI) | Kotlin, XML, Room, MVVM, CameraX |
 | Compass | Kotlin, Compose, Maps, CameraX |
-| Invoice Maker | Kotlin, XML, Firebase |
 
 ### Camera, Location and Security
 | Project | Tech |
 |---|---|
 | GPS Camera | Kotlin, XML, CameraX, Maps |
-| GPS Navigation | Kotlin, XML, Retrofit, Maps |
 | Photo Recovery | Kotlin, XML, MVVM, Media3 |
 | Anti-Theft, Antivirus and Vault | Kotlin, XML, Compose |
 
 ### Calls and Fun
 | Project | Tech |
 |---|---|
-| Fake Call and Prank Sounds | Kotlin, Compose, Hilt, Room, Media3 |
-| Caller Name and Name Ringtone Maker | Kotlin, XML, Firebase |
+| Prank Sounds and Video Call | Kotlin, Compose, Hilt, Room, Media3 |
+| Name Ringtone Maker | Kotlin, XML, Firebase |
 | Auto Multi Clicker | Kotlin, XML |
 
 ## 🌐 Web

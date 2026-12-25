@@ -107,7 +107,7 @@ I build Android apps with **Kotlin**, using **Jetpack Compose** and **XML**. My 
 <p>Compose · Hilt · Room · Media3</p>
 </td>
 <td align="center" valign="top" width="33%">
-<a href="https://play.google.com/store/apps/details?id=com.sendease.ai.smartutility"><img src="https://play-lh.googleusercontent.com/AEecphYRcMNQvB7PRcVQ4obkiZjfJhC3mGpdy6G7Tzflda0P3x5lh8MOMOH-bNOTtzEhPKGI2iMbbA4G-zAbOryN-cIApA6gHGg=s192" width="96" alt="ShareEZ File Transfer"></a>
+<a href="https://play.google.com/store/apps/details?id=com.sendease.ai.smartutility"><img src="https://play-lh.googleusercontent.com/AEecphYRcMNQvB7PRcVQ4obkiZjfJhC3mGpdy6G7Tzflda0P3x5lh8MOMOH-bNOTtzEhPKGI2iMbbA4G-zAbOryN-cIApA6gHGg=w240-h240-rw" width="96" alt="ShareEZ File Transfer"></a>
 <h3><a href="https://play.google.com/store/apps/details?id=com.sendease.ai.smartutility">ShareEZ File Transfer</a></h3>
 <img src="https://img.shields.io/badge/Downloads-10K%2B-34A853?style=for-the-badge&logo=googleplay&logoColor=white" alt="Downloads">
 <p>XML · Hilt · Room · Retrofit</p>

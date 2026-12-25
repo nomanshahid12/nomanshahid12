@@ -178,7 +178,7 @@ I build Android apps with **Kotlin**, using **Jetpack Compose** and **XML**. My 
 ## 🛠️ Tech Stack
 
 ### Languages
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
 ### UI and Architecture
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white) ![XML](https://img.shields.io/badge/XML-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![MVVM](https://img.shields.io/badge/MVVM-555555?style=for-the-badge) ![Hilt](https://img.shields.io/badge/Hilt-2196F3?style=for-the-badge) ![Koin](https://img.shields.io/badge/Koin-F59E0B?style=for-the-badge) ![Coroutines](https://img.shields.io/badge/Coroutines-7F52FF?style=for-the-badge)
@@ -186,8 +186,19 @@ I build Android apps with **Kotlin**, using **Jetpack Compose** and **XML**. My 
 ### Data, Media and Device
 ![Room](https://img.shields.io/badge/Room-6DB33F?style=for-the-badge) ![Retrofit](https://img.shields.io/badge/Retrofit-48B983?style=for-the-badge) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) ![CameraX](https://img.shields.io/badge/CameraX-EA4335?style=for-the-badge) ![Media3](https://img.shields.io/badge/Media3-E91E63?style=for-the-badge) ![Google Maps](https://img.shields.io/badge/Google%20Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white) ![WorkManager](https://img.shields.io/badge/WorkManager-00897B?style=for-the-badge)
 
+### Backend and Web
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
 ### AI and Monetization
 ![ML Kit](https://img.shields.io/badge/ML%20Kit-4285F4?style=for-the-badge&logo=google&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![AdMob](https://img.shields.io/badge/AdMob-EA4335?style=for-the-badge&logo=googleadmob&logoColor=white) ![Play Billing](https://img.shields.io/badge/Play%20Billing-34A853?style=for-the-badge&logo=googleplay&logoColor=white)
+
+## ☁️ Backend & Web Project
+
+**Secure Cloud IDE Platform** (team project, private code)
+
+Contributed Stripe and PayPal payment integration, OTP email delivery logging and networking fixes to a browser-based coding workspace.
+
+<sub>NestJS · Next.js · TypeScript · PostgreSQL · Redis · Docker</sub>
 
 ## 📱 More Projects
 

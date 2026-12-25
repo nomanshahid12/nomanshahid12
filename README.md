@@ -81,9 +81,6 @@ I build Android apps with **Kotlin**, using **Jetpack Compose** and **XML**. My 
 
 ## 📱 More Projects
 
-<details>
-<summary><b>Click to see more Android projects</b></summary>
-
 > Source code of these apps is private. Here is an overview.
 
 ### Video, Photo and AI
@@ -130,8 +127,6 @@ I build Android apps with **Kotlin**, using **Jetpack Compose** and **XML**. My 
 | Prank Call Sounds (2 versions) | Kotlin, XML, Hilt, Room, CameraX, Media3 |
 | Funny Prank Sounds | Kotlin, Compose, Hilt, Room, CameraX, Media3 |
 | Name Ringtone Maker | Kotlin, XML |
-
-</details>
 
 ## 🌐 Web
 - [Globoraa](https://globoraa.com): calculators, file and image tools, and visa guides for expats and travellers

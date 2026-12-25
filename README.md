@@ -2,7 +2,7 @@
 
 # Hi, I'm Noman Shahid 👋
 
-### Senior Android Developer · Kotlin · Jetpack Compose · AI-powered apps
+### Senior Software Engineer · Android Specialist · Kotlin · Jetpack Compose · AI-powered apps
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://noman-shahid.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/nomanshahid00)

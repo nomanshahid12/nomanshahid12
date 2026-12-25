@@ -1,27 +1,53 @@
+<div align="center">
+
 # Hi, I'm Noman Shahid 👋
 
-**Mobile Application Developer (Android)** building apps with Kotlin, Jetpack Compose and XML.
+### Android Developer · Kotlin · Jetpack Compose · AI-powered apps
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://noman-shahid-f0kxhqw.gamma.site/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/nomanshahid00)
 
+![Live apps](https://img.shields.io/badge/Google_Play-18_live_apps-34A853?style=flat-square&logo=googleplay&logoColor=white) ![Android projects](https://img.shields.io/badge/Android_projects-50%2B-3DDC84-555555?style=flat-square&logo=android&logoColor=white)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I build Android apps with **Kotlin**, using **Jetpack Compose** and **XML**. My work covers video and media, AI creative tools, network and device utilities, and productivity apps, and **18 apps I have worked on are live on Google Play**.
+
+## ⭐ Featured Apps
+
+| App | What it does |
+|---|---|
+| **[Network Doctor AI](https://play.google.com/store/apps/details?id=com.wifianalyzer.ai.speedtools)** | WiFi analyzer, speed test, device scanner and AI-powered troubleshooting |
+| **[AI Images & Sticker Maker](https://play.google.com/store/apps/details?id=com.ai.photo.avatar.sticker)** | Creates custom stickers from text prompts and photos with AI |
+| **[AI Voice Changer](https://play.google.com/store/apps/details?id=com.voicemagic.ai.changer)** | Voice effects, AI voice cloning and text to speech |
+| **[DocFlow](https://play.google.com/store/apps/details?id=com.docflow.filereader.pdfviewer.ai)** | Reads, scans and converts PDF and Office documents |
+| **[HD Video Downloader: 4k Player](https://play.google.com/store/apps/details?id=com.videohub.video.downloader.player)** | Video downloading and playback |
+
+## 🤖 AI in My Work
+
+- **AI features in published apps:** sticker generation, voice cloning, network troubleshooting
+- **On-device ML:** Google **ML Kit** in translator, keyboard and scanner projects
+- **Generative AI:** **Gemini** integration in an AI Calculator project
+
+![Gemini](https://img.shields.io/badge/Gemini-AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![ML Kit](https://img.shields.io/badge/ML_Kit-On_device-4285F4?style=flat-square&logo=google&logoColor=white)
+
 ## 🛠️ Tech Stack
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Android](https://img.shields.io/badge/Android_XML-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+| Area | Tools |
+|---|---|
+| **Languages** | Kotlin, C++, Python, JavaScript |
+| **UI** | Jetpack Compose, XML |
+| **Architecture** | MVVM, Hilt, Koin, Coroutines |
+| **Data and Networking** | Room, Retrofit, Firebase |
+| **Media and Device** | CameraX, Media3 / ExoPlayer, Maps and Location, WorkManager |
+| **AI / ML** | ML Kit, Gemini |
+| **Monetization** | AdMob, Google Play Billing |
 
-- **UI:** Jetpack Compose, XML
-- **Architecture:** MVVM, Hilt, Koin, Coroutines
-- **Data:** Room, Retrofit, Firebase
-- **Device and media:** CameraX, Media3 / ExoPlayer, ML Kit, Maps and Location, WorkManager
-- **Monetization:** AdMob, Play Billing
-
-## 🚀 Live on Google Play
+## 🚀 All Apps on Google Play
 
 ### Video and Media
 | App | Tech |
@@ -54,6 +80,9 @@
 | [Funny Prank Call & funny sound](https://play.google.com/store/apps/details?id=com.prankcall.rigtone.audiocall) | Kotlin, XML, Firebase, Media3 |
 
 ## 📱 More Projects
+
+<details>
+<summary><b>Click to see more Android projects</b></summary>
 
 > Source code of these apps is private. Here is an overview.
 
@@ -102,15 +131,18 @@
 | Funny Prank Sounds | Kotlin, Compose, Hilt, Room, CameraX, Media3 |
 | Name Ringtone Maker | Kotlin, XML |
 
-### Modules and Practice
-| Project | Tech |
-|---|---|
-| Ads Module | Kotlin, XML, AdMob |
-| Compose Practice | Kotlin, Compose |
-| Learning Project | Kotlin, Compose |
+</details>
 
 ## 🌐 Web
 - [Globoraa](https://globoraa.com): calculators, file and image tools, and visa guides for expats and travellers
 - [Personal Portfolio](https://github.com/nomanshahid12/Personal-Portfolio): JavaScript
 - [TSL PK Website](https://github.com/nomanshahid12/tsl-pk-website): HTML
 - [LockVerse Privacy Page](https://github.com/nomanshahid12/lockverse-privacy): HTML
+
+---
+
+<div align="center">
+
+**Let's connect:** [LinkedIn](https://www.linkedin.com/in/nomanshahid00) · [Portfolio](https://noman-shahid-f0kxhqw.gamma.site/)
+
+</div>

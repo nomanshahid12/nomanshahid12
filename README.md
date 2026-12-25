@@ -7,7 +7,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://noman-shahid-f0kxhqw.gamma.site/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/nomanshahid00)
 
-![Live apps](https://img.shields.io/badge/Google_Play-18_live_apps-34A853?style=flat-square&logo=googleplay&logoColor=white) ![Downloads](https://img.shields.io/badge/Downloads-6.5M%2B_combined-F29900?style=flat-square) ![Android projects](https://img.shields.io/badge/Android_projects-50%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Android apps](https://img.shields.io/badge/Android_apps-45%2B-34A853?style=flat-square&logo=android&logoColor=white) ![Downloads](https://img.shields.io/badge/Downloads-6.5M%2B_combined-F29900?style=flat-square)
 
 </div>
 
@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About Me
 
-I build Android apps with **Kotlin**, using **Jetpack Compose** and **XML**. My work covers video and media, AI creative tools, network and device utilities, and productivity apps, and **18 apps I have worked on are live on Google Play**.
+I build Android apps with **Kotlin**, using **Jetpack Compose** and **XML**. My work covers video and media, AI creative tools, network and device utilities, and productivity apps, and I have worked on **45+ Android apps**, many of them published on Google Play.
 
 ## 🏆 Top Apps (100K+ Downloads)
 

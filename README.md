@@ -7,7 +7,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://noman-shahid-f0kxhqw.gamma.site/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/nomanshahid00)
 
-![Android apps](https://img.shields.io/badge/Android_apps-45%2B-34A853?style=flat-square&logo=android&logoColor=white) ![Downloads](https://img.shields.io/badge/Downloads-6.5M%2B_combined-F29900?style=flat-square)
+![Android apps](https://img.shields.io/badge/Android_apps-45%2B-34A853?style=flat-square&logo=android&logoColor=white) ![Downloads](https://img.shields.io/badge/Downloads-6.5M%2B_combined-F29900?style=flat-square) ![Top app](https://img.shields.io/badge/Top_app-5M%2B_downloads-E91E63?style=flat-square&logo=googleplay&logoColor=white)
 
 </div>
 
